@@ -5,4 +5,5 @@
 # 2. ☕ 데일리 스크럼
 
 [10월 9일](https://github.com/Company-People/Piece-Plan/wiki/10%EC%9B%94-9%EC%9D%BC)
+
 [10월 10일 ~ 10월 11일](https://github.com/Company-People/Piece-Plan/wiki/10%EC%9B%94-10%EC%9D%BC-~-10%EC%9B%94-11%EC%9D%BC)
