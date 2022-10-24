@@ -4,4 +4,4 @@
 
 # 2. ☕ 데일리 스크럼
 
-[7월 30일 ~ 7월 31일]()
+[10월 9일](https://github.com/Company-People/Piece-Plan/wiki/10%EC%9B%94-9%EC%9D%BC)
