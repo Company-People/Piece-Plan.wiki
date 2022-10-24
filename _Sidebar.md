@@ -15,3 +15,5 @@
 [10월 14일 ~ 10월 16일](https://github.com/Company-People/Piece-Plan/wiki/10%EC%9B%94-14%EC%9D%BC-~-10%EC%9B%94-16%EC%9D%BC)
 
 [10월 17일](https://github.com/Company-People/Piece-Plan/wiki/10%EC%9B%94-17%EC%9D%BC)
+
+[10월 18일](https://github.com/Company-People/Piece-Plan/wiki/10%EC%9B%94-18%EC%9D%BC)
